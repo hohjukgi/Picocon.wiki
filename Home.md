@@ -1,1 +1,1 @@
-Welcome to the Picocon wiki!
+このページではPicoconの特徴や使い方を紹介します
